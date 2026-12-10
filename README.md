@@ -1,4 +1,3 @@
-# Bosch-VAG-Pops-Bangs-CMD
 <div align="center">
 
 # 🔥 Bosch VAG Pops & Bangs CMD
@@ -63,7 +62,7 @@ The three profiles set different minimum ignition-angle calibration values. The 
 | 🟡 **MEDIUM** | −21.75° | −16.50° | −27.00° | Intermediate |
 | 🔴 **HARD** | −30.00° | −20.25° | −31.50° | Most aggressive preset |
 
-<p align="center"><img src="assets/profiles.svg" alt="Comparison of minimum ignition-angle calibration values for the three profiles" width="920"></p>
+![Comparison of minimum ignition-angle calibration values for the three profiles](./images/profiles.svg)
 
 The ME7.5 and MED9.1 ignition values use signed 8-bit data with a factor of **0.75° per unit**. These are calibration limits in degrees of crankshaft angle (°CA), not a measured ignition angle, a fixed retard relative to stock, or a guarantee of exhaust sound intensity.
 
@@ -98,7 +97,7 @@ This calibration sets the lower ignition-angle limit. The patch changes selected
 | 🟡 MEDIUM | `E3` | −29 | −21.75° |
 | 🔴 HARD | `D8` | −40 | −30.00° |
 
-<p align="center"><img src="assets/me75-kfzwmn.svg" alt="Actual changed cells of ME7.5 KFZWMN for the medium profile" width="920"></p>
+![Actual changed cells of ME7.5 KFZWMN for the medium profile](./images/me75-kfzwmn.svg)
 
 Reference map: **16 RPM points × 12 load points**, signed 8-bit. The MEDIUM example changes 16 ignition-map cells. The figure uses load-axis indices rather than unverified physical load values.
 
@@ -141,7 +140,7 @@ The six identified ignition maps share an 18 RPM × 12 relative-cylinder-charge 
 | 🟡 MEDIUM | `EA` / −16.50° | `DC` / −27.00° |
 | 🔴 HARD | `E5` / −20.25° | `D6` / −31.50° |
 
-<p align="center"><img src="assets/med91-kfzwmn.svg" alt="Actual changed cells of MED9.1 KFZWMN with RPM and cylinder-charge axes" width="920"></p>
+![Actual changed cells of MED9.1 KFZWMN with RPM and cylinder-charge axes](./images/med91-kfzwmn.svg)
 
 The graphic shows the primary KFZWMN map only; the other five ignition maps have their own modified cell patterns.
 
@@ -153,7 +152,7 @@ DNWEK defines an engine-speed delta used in the fuel-resumption strategy when A/
 
 The reference map contains 5 coolant-temperature points × 8 engine-speed points. With a factor of 0.01 seconds per unit, its original entries are either 0.80 s or 0.00 s. The patch sets all 40 entries to zero; 25 entries differ from the original.
 
-<p align="center"><img src="assets/med91-kftvsa.svg" alt="Stock versus patched KFTVSA map using coolant temperature and RPM axes" width="920"></p>
+![Stock versus patched KFTVSA map using coolant temperature and RPM axes](./images/med91-kftvsa.svg)
 
 ### 📍 AZSTLU — Start-Phase Diagnostic Masking
 
