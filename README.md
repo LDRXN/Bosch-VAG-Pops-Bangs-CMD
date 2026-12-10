@@ -254,10 +254,10 @@ Write operations: 83
 Changed bytes: 267
 Checksum: NOT CORRECTED
 
-OFFSET       LABEL      ORI       MOD
-0x001C5463   Label3+0   04        C8
-0x001C92B1   Label11+0  04        C8
-0x001D6F30   Label12+48 EF E5 E4  EA EA EA
+OFFSET            ORI         MOD
+0x001C5463        04          C8
+0x001C92B1        04          C8
+0x001D6F30     EF E5 E4    EA EA EA
 ...
 ```
 
@@ -306,8 +306,7 @@ Contributions and feedback are welcome:
 
 ## 📜 Credits and Licensing
 
-**CMD application and documentation:** LDRXN (2026)  
-**Calibration algorithm credit:** Cedre13
+**CMD application and documentation:** LDRXN (2026) 
 
 Distribution and modification rights are subject to the applicable copyright notices and licenses. No additional license grant is implied by this README.
 
